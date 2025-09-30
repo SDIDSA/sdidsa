@@ -1,5 +1,3 @@
-import animate from "./anim.js";
-
 //Init copiable fields
 const animDur = 350;
 
